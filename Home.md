@@ -1,4 +1,4 @@
-Welcome to the Snuff-book wiki!
+Welcome to the meppel leaks Snuff-book wiki! zo moeder, zo dochter
 
 "Wij geven om de armen"
 ![](https://github.com/nixworks/Snuff-book/blob/master/business%20model/wasteil/AI/ArtBoard%20Image%20(425).jpg)
