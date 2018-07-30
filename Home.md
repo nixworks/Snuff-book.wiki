@@ -1,6 +1,6 @@
 Welcome to the meppel leaks Snuff-book wiki! zo moeder, zo dochter
 
-"Het Medea Effect: hier doen we alleen aan mensen downgraden"
+"Het Medea-Effect: hier doen we alleen aan mensen downgraden"
 
 "Wij geven om de armen"
 ![](https://github.com/nixworks/Snuff-book/blob/master/business%20model/wasteil/AI/ArtBoard%20Image%20(425).jpg)
